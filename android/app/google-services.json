@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "777216532198",
+    "project_id": "fire-lab-36409",
+    "storage_bucket": "fire-lab-36409.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777216532198:android:8af0eae81d5be16a43a527",
+        "android_client_info": {
+          "package_name": "com.example.fire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlNKkayWJN9rocMshTdboy6r4dOwXpsDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
